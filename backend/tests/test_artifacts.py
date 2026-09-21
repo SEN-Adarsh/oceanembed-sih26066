@@ -65,3 +65,11 @@ def test_field_metadata_and_mask_are_deterministic(repository):
     assert values.shape == (101, 241)
     assert np.isfinite(values[valid]).all()
     assert (valid | np.isnan(values)).all()
+
+
+def test_prediction_archive_is_available(repository):
+    dates = repository.list_prediction_dates()
+
+    assert dates
+    assert dates[0].isoformat() == "2024-01-01"
+    assert dates[-1].isoformat() == "2024-12-31"

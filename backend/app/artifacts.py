@@ -47,7 +47,7 @@ class ArtifactRepository:
             try:
                 import xarray as xr
 
-                self._prediction_dataset = xr.open_dataset(self.prediction_product)
+                self._prediction_dataset = xr.open_dataset(self.prediction_product, engine="netcdf4")
             except Exception:
                 self._prediction_dataset = None
         self._years = sorted(
