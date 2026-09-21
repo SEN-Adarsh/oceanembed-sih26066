@@ -1,0 +1,38 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.next/
+node_modules/
+
+# Research-only data and training outputs
+Datasets/*
+!Datasets/training/
+Datasets/training/*
+!Datasets/training/stats.json
+!Datasets/training/masks.npz
+!Datasets/training/Y_2024.npy
+checkpoints/
+logs/
+scripts/
+worker/
+
+# Keep only the artifacts used by the public demo
+results/*
+!results/product/
+!results/product/oceanembed_temp_2024.nc
+!results/eval_glorys_2024.json
+!results/eval_argo_model.json
+!results/glorys_vs_argo.json
+!results/casestudy/
+!results/casestudy/casestudy_summary.json
+!results/casestudy/*.npz
+
+# Local/deployment scratch files
+deploy/
+*.log

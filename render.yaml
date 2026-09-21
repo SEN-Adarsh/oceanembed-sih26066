@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: oceanembed-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: OCEANEMBED_ROOT
+        value: /app

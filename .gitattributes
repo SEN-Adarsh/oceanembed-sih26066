@@ -1,0 +1,2 @@
+Datasets/training/Y_2024.npy filter=lfs diff=lfs merge=lfs -text
+results/product/oceanembed_temp_2024.nc filter=lfs diff=lfs merge=lfs -text
